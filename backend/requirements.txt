@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+# psycopg2-binary  # Bỏ comment nếu dùng PostgreSQL thay SQLite
+pydantic[email]
+pydantic-settings
+python-jose[cryptography]
+bcrypt
+passlib
+python-multipart
+pdfplumber
+python-docx
+aiofiles
+aiosqlite
